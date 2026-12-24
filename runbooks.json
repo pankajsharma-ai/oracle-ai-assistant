@@ -1,0 +1,27 @@
+{
+    "ORA-01555": {
+   	"cause": "Snapshot too old",
+   	"resolution": "Increase UNDO retention"
+  },
+    "ORA-01652": {
+   	"cause": "Unable to extend temp segment",
+   	"resolution": "Add temp space"
+    },
+    "ORA-00942": {
+        "cause": "Table or view does not exist.",
+        "resolution": "Check whether the table exists and verify user permissions."
+    },
+    "ORA-00001": {
+        "cause": "Unique constraint violated.",
+        "resolution": "Check for duplicate values before inserting records."
+    },
+    "ORA-01017": {
+        "cause": "Invalid username or password.",
+        "resolution": "Verify database credentials."
+    },
+    "ORA-12154": {
+        "cause": "TNS could not resolve the connect identifier.",
+        "resolution": "Check your tnsnames.ora configuration and connection string."
+    }
+}
+
